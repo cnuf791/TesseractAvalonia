@@ -1,0 +1,4 @@
+TrainedModels/*
+!TrainedModels/.gitkeep
+bin/
+obj/
